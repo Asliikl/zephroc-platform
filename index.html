@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="apple-touch-icon" href="/logo.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#1e1e2e" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f0f4f8" media="(prefers-color-scheme: light)" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zephroc</title>
+    <script>
+      (function () {
+        try {
+          var k = 'app_theme';
+          var v = localStorage.getItem(k);
+          var t =
+            v === 'dark' || v === 'light'
+              ? v
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+    <style>
+      html {
+        background: #11111b;
+        color: #cdd6f4;
+      }
+      html[data-theme='light'] {
+        background: #f0f4f8;
+        color: #111827;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-Dz7_v8vv.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B98Z1YXL.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

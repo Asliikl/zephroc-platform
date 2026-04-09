@@ -1,0 +1,19 @@
+{
+  "name": "Zephroc",
+  "short_name": "Zephroc",
+  "description": "App Store ekran görüntüsü, boyutlandırma ve ASO metin araçları",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#11111b",
+  "theme_color": "#1e1e2e",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
