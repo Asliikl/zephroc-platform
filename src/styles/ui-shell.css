@@ -1,0 +1,32 @@
+.section-heading-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.accordion-title-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hint--inline,
+.warning--inline {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.hint--inline .ui-icon,
+.warning--inline .ui-icon {
+  flex-shrink: 0;
+  margin-top: 1px;
+  opacity: 0.85;
+}
+
+.error-text--icon {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}

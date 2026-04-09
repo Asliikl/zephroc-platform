@@ -1,0 +1,22 @@
+.ui-icon {
+  display: inline-block;
+  vertical-align: -0.125em;
+  flex-shrink: 0;
+}
+
+.inline-spin {
+  animation: ui-icon-spin 0.75s linear infinite;
+}
+
+@keyframes ui-icon-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.nav-tab .ui-icon,
+.generate-btn .ui-icon,
+.hint .ui-icon,
+.warning-text .ui-icon {
+  opacity: 0.92;
+}

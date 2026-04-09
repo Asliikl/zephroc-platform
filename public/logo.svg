@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="zlBg" x1="24" y1="48" x2="24" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e1033" />
+      <stop offset="0.55" stop-color="#312e81" />
+      <stop offset="1" stop-color="#4c1d95" />
+    </linearGradient>
+    <linearGradient id="zlStar" x1="10" y1="34" x2="38" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d9488" />
+      <stop offset="0.45" stop-color="#2dd4bf" />
+      <stop offset="1" stop-color="#6ee7b7" />
+    </linearGradient>
+    <linearGradient id="zlFrame" x1="14" y1="26" x2="34" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f472b6" />
+      <stop offset="1" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="zlNight" x1="16" y1="28" x2="31" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#312e81" />
+      <stop offset="1" stop-color="#1e1b4b" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#zlBg)" />
+  <ellipse cx="24" cy="43.2" rx="11" ry="2.2" fill="#0f0a1a" opacity="0.45" />
+  <path
+    fill="url(#zlStar)"
+    stroke="#0f766e"
+    stroke-width="0.55"
+    stroke-linejoin="round"
+    d="M24.00 8.50L25.85 15.29L31.35 10.89L28.85 17.47L35.89 17.14L30.00 21.00L35.89 24.86L28.85 24.53L31.35 31.11L25.85 26.71L24.00 33.50L22.15 26.71L16.65 31.11L19.15 24.53L12.11 24.86L18.00 21.00L12.11 17.14L19.15 17.47L16.65 10.89L22.15 15.29Z"
+  />
+  <rect x="12.5" y="15.8" width="23" height="7.2" rx="3.6" fill="#a1a1aa" />
+  <ellipse cx="15.2" cy="19.2" rx="2.4" ry="1.35" fill="#fda4af" opacity="0.55" />
+  <path
+    stroke="#171717"
+    stroke-width="0.9"
+    stroke-linecap="round"
+    fill="none"
+    d="M17.2 18.4Q18.6 17.1 20.1 18.4M27.9 18.4Q29.3 17.1 30.8 18.4"
+  />
+  <circle cx="10.8" cy="27.5" r="2.6" fill="#2dd4bf" />
+  <circle cx="37.2" cy="27.5" r="2.6" fill="#2dd4bf" />
+  <rect x="14" y="26.2" width="20" height="11.8" rx="2.4" fill="url(#zlFrame)" />
+  <rect x="15.6" y="27.8" width="16.8" height="8.6" rx="1.35" fill="url(#zlNight)" />
+  <path
+    stroke="#f8fafc"
+    stroke-width="0.55"
+    stroke-linecap="round"
+    fill="none"
+    d="M16.8 31.2Q19 29.4 21.2 31.2T25.6 31.2"
+  />
+  <circle cx="18.1" cy="33.1" r="0.45" fill="#f8fafc" opacity="0.95" />
+  <circle cx="22.4" cy="33.6" r="0.35" fill="#f8fafc" opacity="0.85" />
+  <circle cx="26.2" cy="32.9" r="0.4" fill="#f8fafc" opacity="0.9" />
+  <g fill="#5eead4" opacity="0.92">
+    <path
+      transform="translate(3 4) scale(0.32)"
+      d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+    />
+    <path
+      transform="translate(31 3) scale(0.3)"
+      d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+    />
+    <path
+      transform="translate(17 34) scale(0.26)"
+      d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+    />
+  </g>
+</svg>
